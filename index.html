@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ArcGuide — College & Skills Advisor</title>
+<link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+<header class="nav">
+  <div class="brand"><span class="dot"></span> ArcGuide</div>
+  <div class="tabs">
+    <button class="tab active" data-target="#predictor">College Predictor</button>
+    <button class="tab" data-target="#skills">Skills Advisor</button>
+  </div>
+  <div class="chip">AI • GPT-4o mini</div>
+</header>
+
+<section class="hero">
+  <h1><span>Your Path</span>, Bright & Smart.</h1>
+  <p>Full stop for your burden• ML accuracy • Real AI guidance</p>
+</section>
+
+<main class="wrap">
+  <section id="predictor" class="panel show">
+    <div class="card">
+      <div class="card-head">
+        <h2>🎓 College Predictor</h2>
+        <p>ExtraTrees ML + AI labeling. Choose your course and category.</p>
+      </div>
+      <div class="grid">
+        <div class="field">
+          <label>Rank</label>
+          <input id="rank" type="number" placeholder="e.g. 5400"/>
+        </div>
+        <div class="field">
+          <label>Category</label>
+          <select id="category">
+            <option>GM</option><option>2AG</option><option>2BG</option>
+            <option>3AG</option><option>3BG</option>
+            <option>SCG</option><option>STG</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Course / Branch</label>
+          <select id="course">
+            <option>Computer Science and Engineering</option>
+            <option>Information Science and Engineering</option>
+            <option>Artificial Intelligence and Machine Learning</option>
+            <option>Electronics and Communication Engineering</option>
+            <option>Electrical and Electronics Engineering</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Biotechnology</option>
+            <option>Internet of Things</option>
+            <option>Data Science</option>
+          </select>
+        </div>
+        <div class="field full">
+          <button id="predictBtn" class="btn">Predict</button>
+        </div>
+      </div>
+
+      <div id="overview" class="overview"></div>
+      <div id="colleges" class="cards"></div>
+      <div id="tips" class="tips"></div>
+    </div>
+  </section>
+
+  <section id="skills" class="panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>🧠 Skills Advisor</h2>
+        <p>3 tracks, real projects, certs and an 8-week plan — tailored to your course.</p>
+      </div>
+      <div class="grid">
+        <div class="field"><label>Interests</label><input id="interests" placeholder="AI, web, robotics, finance..."/></div>
+        <div class="field"><label>Strengths</label><input id="strengths" placeholder="math, design, coding, writing..."/></div>
+        <div class="field">
+          <label>Goal</label>
+          <select id="goal"><option>Product Job</option><option>Higher Studies</option><option>Startup</option><option>Research</option><option>Govt Exams</option><option>Abroad</option></select>
+        </div>
+        <div class="field"><label>Hours/week</label><input id="hours" type="number" value="8"/></div>
+        <div class="field full">
+          <button id="skillsBtn" class="btn">Generate Roadmap</button>
+        </div>
+      </div>
+
+      <div id="paths" class="cards"></div>
+      <div id="next30" class="tips"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">Designed to delight. Built to guide.</footer>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
