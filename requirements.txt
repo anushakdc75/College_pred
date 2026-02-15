@@ -4,6 +4,5 @@ python-dotenv
 openai
 geopy
 pandas
-sklearn
 scikit-learn
-pandas
+
